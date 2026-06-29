@@ -1,0 +1,221 @@
+{
+  "skills": [
+    {
+      "name": "Python",
+      "category": "Programming",
+      "description": "General-purpose programming language widely used in AI, data science, and web backend."
+    },
+    {
+      "name": "SQL & Databases",
+      "category": "Data",
+      "description": "Relational database querying, design, and optimization (SQLite, PostgreSQL, MySQL)."
+    },
+    {
+      "name": "Machine Learning",
+      "category": "AI/Data",
+      "description": "Supervised/unsupervised algorithms, evaluation metrics, and frameworks (scikit-learn)."
+    },
+    {
+      "name": "Deep Learning",
+      "category": "AI/Data",
+      "description": "Neural networks, computer vision, NLP, and frameworks like PyTorch or TensorFlow."
+    },
+    {
+      "name": "HTML & CSS",
+      "category": "Frontend",
+      "description": "Core layout and styling languages for building responsive, modern user interfaces."
+    },
+    {
+      "name": "JavaScript",
+      "category": "Frontend",
+      "description": "Programming language for enabling client-side interactive visual elements."
+    },
+    {
+      "name": "React",
+      "category": "Frontend",
+      "description": "Frontend JS library for building component-based single-page user interfaces."
+    },
+    {
+      "name": "System Design",
+      "category": "Software Architecture",
+      "description": "Designing scalable, robust, and distributed backend system architectures."
+    },
+    {
+      "name": "Git & CI/CD",
+      "category": "DevOps",
+      "description": "Version control and automated deployment pipelines (GitHub Actions, Jenkins)."
+    },
+    {
+      "name": "Product Strategy",
+      "category": "Management",
+      "description": "Market analysis, user research, roadmapping, and lifecycle management."
+    },
+    {
+      "name": "API Design",
+      "category": "Programming",
+      "description": "Designing RESTful and GraphQL APIs using Flask, FastAPI, or Node.js."
+    },
+    {
+      "name": "Network Security",
+      "category": "Cybersecurity",
+      "description": "Securing local networks, firewalls, protocols, and routing infrastructure."
+    },
+    {
+      "name": "Penetration Testing",
+      "category": "Cybersecurity",
+      "description": "Identifying and exploits security flaws in software systems and networks."
+    }
+  ],
+  "jobs": [
+    {
+      "title": "Junior Python Developer",
+      "company": "TechStart Solutions",
+      "description": "Looking for a junior Python engineer to maintain and build internal REST APIs and data processing scripts. You will work closely with our database team.",
+      "required_skills": "Python, SQL & Databases, API Design, Git & CI/CD",
+      "location": "Boston, MA (Hybrid)",
+      "salary": "$80,000 - $95,000"
+    },
+    {
+      "title": "Data Scientist",
+      "company": "Insight Analytics",
+      "description": "Join our analytics team to build predictive models, run clean data pipelines, and design ML systems. Experience with data visualization and query optimization is a plus.",
+      "required_skills": "Python, SQL & Databases, Machine Learning, Git & CI/CD",
+      "location": "New York, NY (Remote)",
+      "salary": "$110,000 - $130,000"
+    },
+    {
+      "title": "AI Research Engineer",
+      "company": "NeuralLabs LLC",
+      "description": "Building next-generation generative AI products. Must be highly proficient in PyTorch, deep neural networks, large language model fine-tuning, and general system design.",
+      "required_skills": "Python, Machine Learning, Deep Learning, System Design",
+      "location": "San Francisco, CA (In-Office)",
+      "salary": "$140,000 - $175,000"
+    },
+    {
+      "title": "Frontend Software Engineer",
+      "company": "WebFlow Inc",
+      "description": "Seeking a developer passionate about clean interfaces, high performance web apps, and component systems. Proficiency in modern React, CSS transitions, and HTML5 is required.",
+      "required_skills": "HTML & CSS, JavaScript, React, Git & CI/CD",
+      "location": "Austin, TX (Remote)",
+      "salary": "$95,000 - $115,000"
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "SaaS Factory",
+      "description": "Generalist software engineer needed to help build our core business dashboard. You will work on both the backend API and frontend user-facing React interfaces.",
+      "required_skills": "Python, SQL & Databases, React, HTML & CSS, JavaScript, API Design, Git & CI/CD",
+      "location": "Chicago, IL (Hybrid)",
+      "salary": "$115,000 - $135,000"
+    },
+    {
+      "title": "Associate Product Manager",
+      "company": "Apex Scale Group",
+      "description": "Help us manage the lifecycle of our digital B2B solutions. You will work with engineers to outline technical roadmaps, write specs, and define product strategies.",
+      "required_skills": "Product Strategy, Git & CI/CD, SQL & Databases",
+      "location": "Seattle, WA (Hybrid)",
+      "salary": "$90,000 - $105,000"
+    },
+    {
+      "title": "Security Analyst / PenTester",
+      "company": "SecureSphere Inc",
+      "description": "Help protect our client networks by running vulnerability assessments, ethical hacks, and configuration audits. Document security issues and assist developers in patching them.",
+      "required_skills": "Network Security, Penetration Testing, Python, SQL & Databases",
+      "location": "Washington, D.C. (In-Office)",
+      "salary": "$105,000 - $125,000"
+    }
+  ],
+  "courses": [
+    {
+      "title": "Python for Everybody Specialization",
+      "provider": "Coursera / UMich",
+      "url": "https://www.coursera.org/specializations/python",
+      "associated_skills": "Python"
+    },
+    {
+      "title": "The Ultimate MySQL BootCamp: Go from SQL Beginner to Expert",
+      "provider": "Udemy",
+      "url": "https://www.udemy.com/course/the-ultimate-mysql-bootcamp/",
+      "associated_skills": "SQL & Databases"
+    },
+    {
+      "title": "Machine Learning Specialization by Andrew Ng",
+      "provider": "DeepLearning.AI / Stanford",
+      "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+      "associated_skills": "Machine Learning"
+    },
+    {
+      "title": "Deep Learning Specialization",
+      "provider": "DeepLearning.AI",
+      "url": "https://www.coursera.org/specializations/deep-learning",
+      "associated_skills": "Deep Learning"
+    },
+    {
+      "title": "Modern HTML & CSS from the Beginning",
+      "provider": "Brad Traversy / Udemy",
+      "url": "https://www.udemy.com/course/modern-html-css-from-the-beginning/",
+      "associated_skills": "HTML & CSS"
+    },
+    {
+      "title": "JavaScript: The Advanced Concepts",
+      "provider": "Zero To Mastery",
+      "url": "https://academy.zerotomastery.io/p/javascript-advanced-concepts",
+      "associated_skills": "JavaScript"
+    },
+    {
+      "title": "React - The Complete Guide (incl. Hooks, React Router, Redux)",
+      "provider": "Academind / Udemy",
+      "url": "https://www.udemy.com/course/react-the-complete-guide-incl-redux/",
+      "associated_skills": "React"
+    },
+    {
+      "title": "Grokking the System Design Interview",
+      "provider": "DesignGurus.io",
+      "url": "https://www.designgurus.io/course/grokking-the-system-design-interview",
+      "associated_skills": "System Design"
+    },
+    {
+      "title": "REST APIs with Flask and Python",
+      "provider": "Udemy",
+      "url": "https://www.udemy.com/course/rest-apis-with-flask-and-python/",
+      "associated_skills": "API Design"
+    },
+    {
+      "title": "CompTIA Security+ Certification Course",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/",
+      "associated_skills": "Network Security"
+    },
+    {
+      "title": "Practical Ethical Hacking - The Complete Course",
+      "provider": "TCM Security",
+      "url": "https://academy.tcm-sec.com/",
+      "associated_skills": "Penetration Testing"
+    }
+  ],
+  "career_paths": [
+    {
+      "from": "Junior Python Developer",
+      "to": "Data Scientist",
+      "steps": "1. Master advanced SQL queries\n2. Learn data visualization libraries (Pandas, Matplotlib)\n3. Complete introductory statistics & machine learning algorithms\n4. Build and deploy predictive models.",
+      "timeline": "6-12 Months"
+    },
+    {
+      "from": "Junior Python Developer",
+      "to": "AI Research Engineer",
+      "steps": "1. Solidify understanding of multivariable calculus and linear algebra\n2. Complete Deep Learning specialization (PyTorch/TensorFlow)\n3. Replicate research papers (e.g. transformers, diffusion models)\n4. Master high-performance computing & PyTorch DDP.",
+      "timeline": "12-18 Months"
+    },
+    {
+      "from": "Frontend Software Engineer",
+      "to": "Full Stack Developer",
+      "steps": "1. Understand backend protocols & database design (SQL/NoSQL)\n2. Learn a backend programming language/framework (Python/Flask or Node.js)\n3. Master API design & security (JWT, CORS, OAuth)\n4. Learn containerization (Docker) and deployment.",
+      "timeline": "6-9 Months"
+    },
+    {
+      "from": "Full Stack Developer",
+      "to": "AI Research Engineer",
+      "steps": "1. Learn numerical computing & data handling in Python\n2. Study core Machine Learning and neural network theory\n3. Gain expertise in PyTorch and transformer models\n4. Develop deployment pipelines for large LLMs.",
+      "timeline": "9-15 Months"
+    }
+  ]
+}

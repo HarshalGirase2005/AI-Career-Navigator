@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Career Navigator - Offline Multi-Agent System</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Background glowing accents -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <h2>Navigator</h2>
+                <span class="badge">OFFLINE ADK</span>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#intake-section" class="nav-item active" id="nav-intake">
+                    <span class="icon">📥</span> Profile Intake
+                </a>
+                <a href="#console-section" class="nav-item" id="nav-console">
+                    <span class="icon">🖥️</span> Agents Console
+                </a>
+                <a href="#dashboard-section" class="nav-item disabled" id="nav-dashboard">
+                    <span class="icon">📊</span> Career Dashboard
+                </a>
+            </nav>
+
+            <div class="system-status">
+                <div class="status-indicator online"></div>
+                <div class="status-text">
+                    <p class="status-title">System Status</p>
+                    <p class="status-desc" id="engine-status">Offline Heuristics Ready</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="main-header">
+                <h1>AI Career Navigator</h1>
+                <p class="subtitle">Offline Multi-Agent Career Strategy & Job Matching Engine</p>
+            </header>
+
+            <!-- SECTION 1: Intake Profile Form -->
+            <section id="intake-section" class="content-section active">
+                <div class="card glass-card">
+                    <div class="card-header">
+                        <h3>Create Career Profile</h3>
+                        <p>Fill in details or upload your resume to let the ADK Agent Team execute your analysis.</p>
+                    </div>
+                    <form id="intake-form" class="grid-form">
+                        <div class="form-group">
+                            <label for="user-name">Full Name</label>
+                            <input type="text" id="user-name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group half-width">
+                            <label for="current-role">Current Role</label>
+                            <input type="text" id="current-role" placeholder="e.g., Junior Python Developer" required list="roles-list">
+                        </div>
+                        <div class="form-group half-width">
+                            <label for="target-role">Target Role</label>
+                            <input type="text" id="target-role" placeholder="e.g., Data Scientist" required list="roles-list">
+                        </div>
+
+                        <!-- Data List for Quick Input -->
+                        <datalist id="roles-list">
+                            <option value="Junior Python Developer">
+                            <option value="Data Scientist">
+                            <option value="AI Research Engineer">
+                            <option value="Frontend Software Engineer">
+                            <option value="Full Stack Developer">
+                            <option value="Associate Product Manager">
+                            <option value="Security Analyst / PenTester">
+                        </datalist>
+
+                        <div class="form-group full-width">
+                            <label for="resume-upload">Upload Resume (TXT file)</label>
+                            <div class="file-drop-zone" id="drop-zone">
+                                <input type="file" id="resume-upload" accept=".txt">
+                                <span class="drop-icon">📄</span>
+                                <span class="drop-text">Drag & drop your TXT resume, or click to browse</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="resume-text">Or Paste Resume Content</label>
+                            <textarea id="resume-text" rows="8" placeholder="Paste your resume text details here..." required></textarea>
+                        </div>
+
+                        <div class="form-actions full-width">
+                            <button type="submit" class="btn btn-primary btn-glow" id="btn-submit-intake">
+                                <span class="btn-text">Initiate Multi-Agent Analysis</span>
+                                <span class="btn-loader"></span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <!-- SECTION 2: Live Agents Console -->
+            <section id="console-section" class="content-section">
+                <!-- Agent Collaboration Visualization -->
+                <div class="agent-graph-card glass-card">
+                    <h3>Agent Collaboration Lifecycle</h3>
+                    <div class="agent-nodes">
+                        <div class="agent-node" id="node-intake">
+                            <div class="node-circle">📥</div>
+                            <span>Intake Agent</span>
+                            <div class="node-pulse"></div>
+                        </div>
+                        <div class="agent-connector"></div>
+                        <div class="agent-node" id="node-advisor">
+                            <div class="node-circle">🧭</div>
+                            <span>Advisor Agent</span>
+                            <div class="node-pulse"></div>
+                        </div>
+                        <div class="agent-connector"></div>
+                        <div class="agent-node" id="node-gap">
+                            <div class="node-circle">🔍</div>
+                            <span>Gap Agent</span>
+                            <div class="node-pulse"></div>
+                        </div>
+                        <div class="agent-connector"></div>
+                        <div class="agent-node" id="node-matcher">
+                            <div class="node-circle">💼</div>
+                            <span>Job Matcher</span>
+                            <div class="node-pulse"></div>
+                        </div>
+                        <div class="agent-connector"></div>
+                        <div class="agent-node" id="node-optimizer">
+                            <div class="node-circle">⚡</div>
+                            <span>Optimizer Agent</span>
+                            <div class="node-pulse"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Agent Terminal Logs -->
+                <div class="terminal-card glass-card">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <div class="terminal-title">ADK Agent Sequence Terminal</div>
+                        <button class="btn-clear-logs" id="clear-logs-btn">Clear Logs</button>
+                    </div>
+                    <div class="terminal-body" id="terminal-logs">
+                        <div class="terminal-line system">[System] Waiting for profile intake submission...</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 3: Strategy & Recommendation Dashboard -->
+            <section id="dashboard-section" class="content-section">
+                <!-- Profile Header Summary -->
+                <div class="user-summary-card glass-card">
+                    <div class="summary-details">
+                        <h2 id="summary-user-name">Welcome Back, User</h2>
+                        <div class="roles-pathway">
+                            <span class="role-badge current" id="summary-current-role">Junior Python Developer</span>
+                            <span class="pathway-arrow">➔</span>
+                            <span class="role-badge target" id="summary-target-role">Data Scientist</span>
+                        </div>
+                    </div>
+                    <div class="summary-stats">
+                        <div class="stat-box">
+                            <span class="stat-val" id="summary-match-rate">0%</span>
+                            <span class="stat-label">Top Match Rate</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-val" id="summary-gap-count">0</span>
+                            <span class="stat-label">Missing Skills</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Left: Roadmap & Skill Gap -->
+                    <div class="dashboard-left">
+                        <!-- Career Path Timeline -->
+                        <div class="card glass-card">
+                            <div class="card-header">
+                                <h3>Transition Roadmap</h3>
+                                <span class="badge" id="roadmap-timeline">6-12 Months</span>
+                            </div>
+                            <div class="timeline" id="roadmap-timeline-steps">
+                                <!-- Steps populated dynamically -->
+                            </div>
+                        </div>
+
+                        <!-- Skill Gap Comparison -->
+                        <div class="card glass-card">
+                            <div class="card-header">
+                                <h3>Skill Gap Alignment</h3>
+                            </div>
+                            <div class="skills-alignment-container">
+                                <div class="skills-alignment-lists">
+                                    <div class="skills-list-col">
+                                        <h4>Matching Skills</h4>
+                                        <div class="skills-tag-group" id="matching-skills-tags">
+                                            <!-- Matching skills -->
+                                        </div>
+                                    </div>
+                                    <div class="skills-list-col">
+                                        <h4>Missing Skills</h4>
+                                        <div class="skills-tag-group" id="missing-skills-tags">
+                                            <!-- Missing skills -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Jobs & Learning Paths -->
+                    <div class="dashboard-right">
+                        <!-- Job Matches -->
+                        <div class="card glass-card">
+                            <div class="card-header">
+                                <h3>Matched Jobs (SQLite DB)</h3>
+                            </div>
+                            <div class="jobs-list" id="jobs-list-container">
+                                <!-- Jobs populated dynamically -->
+                            </div>
+                        </div>
+
+                        <!-- Learning recommendations -->
+                        <div class="card glass-card">
+                            <div class="card-header">
+                                <h3>Recommended Learning paths</h3>
+                            </div>
+                            <div class="courses-list" id="courses-list-container">
+                                <!-- Courses populated dynamically -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom: Resume Optimization recommendations -->
+                <div class="card glass-card full-width-card">
+                    <div class="card-header">
+                        <h3>Resume Optimization Suggestions</h3>
+                    </div>
+                    <div class="optimizer-layout">
+                        <div class="optimized-summary-box">
+                            <h4>Optimized Resume Summary (Copy & Paste)</h4>
+                            <p id="optimized-summary-text">Highly motivated professional transitioning...</p>
+                        </div>
+                        <div class="optimization-bullets-box">
+                            <h4>Actionable Editing Suggestions</h4>
+                            <ul id="optimization-suggestions-list">
+                                <!-- Optimization bullets -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database Controls -->
+                <div class="db-controls-container">
+                    <button class="btn btn-secondary" id="btn-reset-db">Clear Profile & Restart</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Alert System -->
+    <div id="toast" class="toast"></div>
+
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>
